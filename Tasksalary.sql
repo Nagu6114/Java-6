@@ -1,0 +1,10 @@
+create database employee;
+show databases;
+use employee;
+show tables;
+create table details(id int,name varchar(20),designation varchar(20),salary int);
+insert into details values(1,'Naruto','java developer','120000'),(2,'Sasuke','web developer','35000'),(3,'sakura','Uiux designer','130000'),(4,'Rosy','product developer','253000');
+select * from details;
+drop table details;
+alter table details add column percentage int;
+update details set percentage =case when salary>100000 then 10 when salary<=100000 then 0 end;
